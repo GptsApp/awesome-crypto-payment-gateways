@@ -20,6 +20,7 @@ Maintained by [CryptoPayHub](https://cryptopayhub.net) — independent reviews a
 
 ## Payment Gateways
 
+- [OxPay (OxWallet)](https://oxwallet.app/oxpay) - 0.5% flat fee, No-KYC, Non-Custodial Direct Wallet & Custodial Vault crypto gateway (USDT, USDC, TON, SOL, BTC) with [25 MIT open-source CMS plugins](https://github.com/Oxchanger/oxpay-plugins).
 ### Full-Service (Custodial)
 
 | Gateway | Coins | Fiat Settlement | KYC | Pricing |
