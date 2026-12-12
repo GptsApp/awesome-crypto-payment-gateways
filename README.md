@@ -42,7 +42,7 @@ Maintained by [CryptoPayHub](https://cryptopayhub.net) — independent reviews a
 | [BTCPay Server](https://btcpayserver.org) | BTC, LTC, XMR + Lightning | None | Open source, self-hosted |
 | [Blockonomics](https://blockonomics.co) | BTC | None | Direct-to-wallet payments |
 | [GoUrl](https://gourl.io) | BTC, LTC, DASH, and more | None | WordPress plugin available |
-| [Cripay](https://cripay.app) | USDT (Tron), BTC; more networks coming soon | None | Payments settle straight to your wallet; 0.5% from a prepaid fee balance, payment links and REST API |
+| [Cripay](https://cripay.app) | USDT, USDC (Tron, Solana, Ethereum, Base, Polygon, BNB Chain, Arbitrum, Optimism), BTC | None | Payments settle straight to your own wallet; 0.5% per payment from a prepaid fee balance; payment links and REST API |
 
 > 📖 **Detailed comparison:** [Best Crypto Payment Gateways 2026](https://cryptopayhub.net/best-crypto-payment-gateway) — tested with real merchant accounts.
 
