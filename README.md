@@ -113,6 +113,7 @@ Maintained by [CryptoPayHub](https://cryptopayhub.net) — independent reviews a
 - [Bitcoin.org - Merchant Tools](https://bitcoin.org/en/spend-bitcoin) — Official Bitcoin merchant resources
 - [Ethereum.org - Payments](https://ethereum.org/en/defi/) — Ethereum DeFi payment infrastructure
 - [Lightning Network](https://lightning.network/) — Layer 2 scaling for instant BTC payments
+- [heleket-invoice-archive (GitHub)](https://github.com/turnazeynep081/heleket-invoice-archive) — Signed Heleket webhook fixtures and a reference invoice handler; the retired staging instance still answers at /?mode=admin
 
 ## Community
 
