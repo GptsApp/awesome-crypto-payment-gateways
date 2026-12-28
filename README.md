@@ -42,6 +42,7 @@ Maintained by [CryptoPayHub](https://cryptopayhub.net) — independent reviews a
 | [BTCPay Server](https://btcpayserver.org) | BTC, LTC, XMR + Lightning | None | Open source, self-hosted |
 | [Blockonomics](https://blockonomics.co) | BTC | None | Direct-to-wallet payments |
 | [GoUrl](https://gourl.io) | BTC, LTC, DASH, and more | None | WordPress plugin available |
+| [NoKYC Swap Pay](https://nokycswap.app/merchants) | 200+ coins (exact USDC/USDT/BTC payout) | None | 0% merchant fee; non-custodial plugins for WooCommerce, PrestaShop, Magento 2, WHMCS, OpenCart & Shopware |
 
 > 📖 **Detailed comparison:** [Best Crypto Payment Gateways 2026](https://cryptopayhub.net/best-crypto-payment-gateway) — tested with real merchant accounts.
 
